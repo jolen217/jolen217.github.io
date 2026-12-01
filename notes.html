@@ -1,0 +1,284 @@
+<LINK rel="stylesheet" href="style.css">
+<meta name="keywords" content="Nan, Zhao, attention, cognitive, vision, modeling, brain, computational, neuroscience, CAVIS, FSU">
+<TITLE>Nan's Notes</TITLE>
+</HEAD>
+<BODY>
+<CENTER><P><IMG SRC="FSU_log.jpg"></IMG></P>
+</CENTER>
+<P></P>
+
+<H4> Frist and second derivatives of image </H4>
+
+<P class="desc">Notes</P>
+
+<ul>
+<li><A HREF="http://www.mif.vu.lt/atpazinimas/dip/FIP/fip-Derivati.html">Derivative-based Operations</A><br><br>
+- First derivative (Gradient): basic, Prewitt (basic*uniform), Sobel (basic*triangular), Gaussian (basic+gaussian). I.e.: h_1 = [1 0 -1]<br>
+- Second derivative (Laplacian): basic, frequency domain, Second-Derivative-in-the-Gradient-Direction (SDGD). I.e.: h_2 = h_1 (x) h_1 = [1 0 -2 0 1]
+</li>
+</ul>
+
+<H4> Conditional Random Field </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://blog.echen.me/2012/01/03/introduction-to-conditional-random-fields/">[Blog] Introduction to Conditional Random Fields</A>
+</li></ul>
+
+
+<H4> Watershed transformation on image segmentation </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://cmm.ensmp.fr/~beucher/wtshed.html">Image segmentation and mathematical morphology</A>
+</li></ul>
+
+
+<H4> Level set </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://www.youtube.com/watch?v=YhqhuhfEPWQ">What is level set?</A>
+</li></ul>
+
+<ul><li>
+<A HREF="http://www.youtube.com/watch?v=vWFjqgb-ylQ">What is gradient flow?</A>
+</li></ul>
+
+<H4> Fourier Transform </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm">Fourier Transform, Spectral Analysis, Frequency Analysis</A>
+</li></ul>
+
+<ul><li>
+<A HREF="http://www.cs.unm.edu/~brayer/vision/fourier.html">INTRODUCTION TO FOURIER TRANSFORMS FOR IMAGE PROCESSING </A>
+</li></ul>
+
+<ul><li>
+<img src="transforms.jpg" height=150 width=600></img>
+</li></ul>
+
+<H4> Kalman Filter </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://blog.cordiner.net/2011/05/03/object-tracking-using-a-kalman-filter-matlab/">Object tracking using a Kalman filter (MATLAB)</A>
+</li></ul>
+
+<H4> Visual system </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+Eye<br><br> 
+
+When light enters the eye, it is refracted after passing through the cornea (角膜), 
+then passes through the pupil (瞳孔) that is controlled by the iris (虹膜) and is further refracted by the lens. 
+An inverted image is projected onto the retina (视网膜) by a compond lens based on the corea and lens.  
+</li></ul>
+
+<ul><li>
+Retina<br><br>
+
+In the retina, the photoreceptors (光感受器) synapse onto bipolar cells (双极细胞) and then ganglion cells (节细胞), 
+which conduct action potential (动作电位) to the brain.<br><br>
+ 
+The retina consists of a large number of photoreceptor cells with opsins (视蛋白), 
+which absorbs a photon (光子) and transmits a signal to the cell. 
+There are two types of opsins, rod (视杆) ones and cone (视锥) ones. 
+Rod opsins are used to see at low levels of light whereas cone opsins are used to see at normal levels of light. 
+There are three types of cones that differ in the wavelengths of light they absorb: 
+short or blue, middle or green, long or red. <br><br>
+
+The processing in the retina includes convergence and divergence from photoreceptors to bipolar cells, 
+as well as the formation of center-surround receptive fields (RF) of bipolar and ganglion cells
+and more complex receptive field (i.e.: sensitive to either color or motion) 
+by transmitting information laterally (in the same layer). 
+The release of neurotransmitters between bipolar and ganglion cells is controlled by the rhodopsin (视紫质),
+brightness detectors that change from violet to colorless after light presents. <br><br>
+
+Finally, five populations of ganglion cells send action potential (visual information) to brain: 
+K cells (with very large center-only RF's that are sensitive to color), 
+M cells (with large center-surround RF's that are sensitive to depth and rapidly adapt to a stimulus), 
+P cells (with smaller center-surround RF's that are sensitive to color and shape), 
+</li></ul>
+
+<ul><li>
+Optic nerve<br><br>
+
+Through the optic nerve, K, M and P cells send action potential to the lateral geniculate nucleus (外侧膝状核) 
+in the thalamus (丘脑) through different axons (轴突) parallelly so as to reconstruct the visual world.<br><br>
+
+The forth population above sends information to the pretectum (前顶盖) for the contol of 
+the biological clock and sleep regulation. <br><br>
+
+The last population sends information to the superior colluculus (上丘脑) for the control of 
+eye movements and other motor responses. 
+</ul></li>
+
+<ul><li>
+Optic chiasm (视交叉)<br><br>
+
+Through optic chiasm at the base of the hypothalmus (下丘脑), the primary visual cortex on the right
+is able to deal with the left half of the field of view from both eyes, and so is the left brain. 
+</li></ul>
+
+<ul><li>
+Optic tract (视束)<br><br>
+
+Both end in the lateral geniculate nucleus (LGN). 
+</li></ul>
+
+<ul><li>
+Lateral geniculate nucleus (外侧膝状核)<br><br>
+
+It is a sensory relay nucleus in the thalamus of the brain that relay the cisual image to the primary visual cortex (V1)
+, which is located at the back of the brain in the occipital lobe (枕骨脑叶). 
+Meanwhile, it also processes information from the visual cortex. 
+</li></ul>
+
+<ul><li>
+Optic radiation (视辐射)<br><br>
+
+It sends information from LGN to layer 4 of the visual cortex. 
+</li></ul>
+
+<ul><li>
+Visual cortex (视皮层)<br><br>
+
+A human brain contains five layers of visual cortex, V1~V5, where V1 receives information directly from LGN. 
+V1 and V2 are believed to provide edge/corner detection and basic color/motion processing. 
+
+The complexity of the neural representations increases with the layer in the visual hierarchy. 
+Whereas neurons in V1 may respond to a line segment with particular location and orientaion, 
+neurons in higher levels and visual association cortex may selectively respnd to complte object or even a particular object. 
+Regarding the increasing complexity of neural representation in the visual hierarchy, 
+two interconnected streams hypothesis was proposed: 
+the "where" stream (involved in spatial attention and eye/hand movements) and 
+the "what" stream (involved in recognition and categorization). 
+
+</li></ul>
+
+<H4> Bayes' Theorem </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+Most common form: 
+<ul><li><pre>
+P(A|B) = P(A,B)/P(B)
+</li></ul></pre>
+</li></ul>
+
+<ul><li><pre>
+Chain rule: 
+<br>P(A,B,C,D) = P(A,B,C|D)P(D) = P(A,B|C,D)P(C|D)P(D)
+<br>= P(A|B,C,D)P(B|C,D)P(C|D)P(D)
+</li></ul></pre>
+
+<ul><li><pre>
+P(A,B|C) = P(A,B,C)/P(C) = P(A|B,C)P(B,C)/P(C) = P(A|B,C)P(B|C)P(C)/P(C) 
+<br>= P(A|B,C)P(B|C)
+</li></ul></pre>
+
+<ul><li>
+If B and C are independent (1) and conditional independent given A (2), then: 
+<ul><li><pre>
+P(A|B,C) = P(A,B,C)/P(B,C) 
+<br>= P(B,C|A)P(A)/P(B)P(C)      ...(1)
+<br>= P(B|A)P(C|A)P(A)/P(B)P(C)  ...(2)
+<br>= P(B|A)P(A|C)/P(B)
+</li></ul></pre>
+</li></ul>
+
+
+<H4> Matrix Computations </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+	QR decomosition (QR factorization):
+	<ul><li>
+		Given m-by-n matrix A, 
+	<pre>
+		A = QR</pre>
+	where Q is m-by-m orthogonal and R is m-by-n upper triangular. If A has full column rank then the first n columns of Q form an orthonormal basis for range(A). Thus, calculation of the QR factorization is one way to compute an orthonormal basis for a set of vectors. 
+	</li><li>
+		Orthogonal matrix -- QQ'= I. Then each column vector of Q form an orthonormal basis. 
+	</li><li>
+		Orthonormal basis: 
+		<br>
+		The vectors v_1,...,v_k form an orthonormal basis for a subspace S if they are orthonormal and span S. 
+	</li><li>
+		Span of {v_1,...v_n}:
+		<br>
+		the set of all linear combinations of these vectors
+	</li><li>
+		IDEA: dimension <-- basis for span <-- maximal linearly independent subset + span <-- linear combination --> linear independent --> orthonormal --> orthonormal basis
+	</li><li>
+		Range -- range(A) = {y: y = Ax}
+	</li><li>
+		Null space -- null(A) = {x: Ax = 0}
+	</li><li>
+		Rank -- rank(A) = dim(range(A)) which means the maximal number of independent rows or columns. 
+	</li><li>
+		Singular -- if inverse matrix A^(-1) exists, then A is nonsingular. OW A is singular. 
+	</li><li>
+		Inverse matrix -- AA^(-1)=1
+	</li></ul>
+</li></ul>
+
+<ul><li>
+	SVD decomosition (Singular Value Decomposition):
+	<ul><li>
+		Description: if A is a real m-by-n matrix, then there exist orthogonal matrices (singular vectors):
+		<pre>
+		m-by-m matrix U		and	n-by-n matrix V</pre>
+		such that
+		<pre>
+		U'AV = diag(d_1,d_2,...d_p)</pre>
+		, where p = min{m,n} and singular values d_i >= 0 are the lengths of the semi-axes of the hyperellipsoid E defined by E = {Ax: ||x||_2 = 1}. 
+	</li></ul>
+</li></ul>
+
+
+<H4> Unsupervised segmentation </H4>
+
+<P class="desc">Notes</P>
+
+<ul><li>
+<A HREF="http://johnwinn.org/Research/LOCUS.html">LOCUS</A>
+</li></ul>
+
+<H4> Medical image datasets </H4>
+
+<P class="desc">MRI</P>
+
+<ul><li>
+<A HREF="http://www.oasis-brains.org/">OASIS (Brain)</A>
+</li></ul>
+<ul><li>
+<A HREF="http://www.giveascan.org/gallery">Lung Cancer Datasets</A>
+</li></ul>
+
+
+<CENTER><P class="desc">
+<A HREF="index.html">[Home]</A> -
+<A HREF="calendar.html">[Calendar]</A> -
+<A HREF="research.html">[Research]</A> -
+<A HREF="courses.html">[Courses]</A> -
+<A HREF="notes.html">[Notes]</A>
+</P></CENTER>
+
+<HR>
+
+<CENTER><P class="sm">Copyright &copy; 2014 by the Florida State University, CAVIS and
+<A HREF="mailto:nzhao@cs.fsu.edu">Nan Zhao</A></P.sm></CENTER> </BODY></HTML>
+
