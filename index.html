@@ -1,201 +1,417 @@
-<HTML><HEAD><LINK rel="stylesheet" href="style.css">
-<meta name="keywords" content="Nan, Zhao, attention, cognitive, vision, modeling, brain, computational, neuroscience, CAVIS, FSU">
-<TITLE>Nan Zhao's Home Page</TITLE>
-</HEAD>
-<BODY bgcolor="#ccffcc">
-<CENTER><P><IMG SRC="FSU_log.jpg"></IMG></P>
-</CENTER>
-<P></P>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Nan Zhao">
+  <meta name="keywords" content="Nan Zhao, computer vision, semantic segmentation, computational neuroscience, attention, FSU">
+  <title>Nan Zhao</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #fff; }
+    body, td, th, tr, p, a, li { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
+    a { color: #1772d0; text-decoration: none; }
+    a:hover, a:focus { color: #f09228; }
+    strong { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
+    heading { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 22px; }
+    papertitle { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
+    name { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 32px; }
+    .main { width: 100%; max-width: 800px; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
+    .section { width: 100%; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
+    .section td { padding: 20px; vertical-align: middle; }
+    .thumb { width: 25%; vertical-align: middle; }
+    .thumb img { width: 100%; max-width: 160px; border-radius: 4px; }
+    .avatar { width: 100%; max-width: 100%; border-radius: 50%; }
+    .motto { color: #888; letter-spacing: 1px; }
+    details summary { cursor: pointer; }
+    details li { margin-bottom: 6px; }
+    .footer { text-align: right; font-size: 12px; color: #888; }
+    .intro-row td { vertical-align: middle; }
+    .loop { margin-top: 0; }
+    .loop li { margin-bottom: 4px; }
+    .note { color: #666; font-style: italic; }
+    .question td { padding: 28px 20px 4px 20px; border-top: 1px solid #eee; }
+    .qnum { font-size: 13px; font-weight: 700; color: #fff; background: #f09228; border-radius: 4px; padding: 2px 6px; margin-right: 6px; vertical-align: 3px; }
+    .qtitle { font-size: 16px; font-style: italic; color: #555; }
+    .qtitle a { font-size: 16px; }
+    .keywords { padding: 4px 20px 16px 20px !important; color: #666; }
+    .qsub { display: inline-block; margin-top: 6px; }
+    .tag { display: inline-block; font-size: 12px; color: #1772d0; background: #eef4fb; border-radius: 10px; padding: 2px 9px; margin: 2px 4px 2px 0; }
+    .pair img { width: 48%; max-width: 78px; }
+    .badge { width: 100%; max-width: 160px; aspect-ratio: 4 / 3; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 4px; background: #eef4fb; color: #1772d0; font-weight: 700; font-size: 18px; text-align: center; }
+    .badge span { font-size: 12px; font-weight: 400; color: #555; }
+    .anomaly { padding: 0 20px 16px 20px !important; color: #666; font-size: 13px; }
+    .stack img { display: block; margin: 0 0 6px 0; }
+    @media (max-width: 600px) {
+      name { font-size: 24px; }
+    }
+  </style>
+</head>
 
-<H1>
-<CENTER>IMAGE <=> IMAGINE <=> INTELLIGENCE<BR>
-<BR>
-Nan Zhao's Page III<BR>
-</H1>
+<body>
+<table class="main"><tbody><tr><td style="padding:0">
 
-<hr>
-" As a scientist, you're probably not going to get rich. Your friends and relatives probably won't understand what you're doing. And if you work in a field like elementary particle physics, you won't even have the satisfaction of doing something that is immediately useful. But you can get great satisfaction by recognizing that your work in science is a part of history. "
-  
--- by Steven Weinberg (the 1979 Nobel Prize laureate in physics for his work on the theory of electroweak unification) 
-<hr>
-<hr>
-You are entitled to a reward of <font color="red"><EM>$15</EM></font> if you are the first person to provide an algorithm that automatically produces the segmentation of me (like the right image) given the left image. (The right image is only for evaluation. Make use of it in the algorithm is unacceptable. ) 
-<hr>
+  <!-- ===== Intro ===== -->
+  <table class="section"><tbody>
+    <tr class="intro-row">
+      <td style="padding:2.5%; width:63%; vertical-align:middle">
+        <p style="text-align:center"><name>Nan Zhao III (赵楠)</name></p>
+        <p style="text-align:center" class="motto">Life-Long Roadmap:<br>IMAGE &hArr; IMAGINE &hArr; INTELLIGENCE</p>
+        <p>
+          I'm a staff software engineer at <a href="https://www.asml.com/">ASML</a> in San Jose, where I lead a small team landing physical AI solutions on perception systems across all SEM inspection and metrology products. Before joining ASML in 2015, I did my PhD at <a href="https://www.fsu.edu/">FSU</a> with <a href="http://www.cs.fsu.edu/~liux/">Dr. Xiuwen Liu</a>, my M.S. with Dr. Jianzhou Zhang and B.S. at <a href="http://www.scu.edu.cn/en/">SCU</a>, all in Computer Science.
+        </p>
+        <p style="text-align:center">
+          <a href="mailto:nan.zhao.career@gmail.com">Email</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/nanzhao217/">LinkedIn</a> &nbsp;/&nbsp;
+          <a href="https://github.com/jolen217">GitHub</a>
+        </p>
+      </td>
+      <td style="padding:2.5%; width:37%; max-width:37%">
+        <a href="nzhao_cartoon.jpg"><img class="avatar" alt="Nan Zhao" src="nzhao_cartoon.jpg"></a>
+      </td>
+    </tr>
+  </tbody></table>
 
-<TABLE cellpadding=5 border=0 width=100%>
-<TR>
-<!--<TD nowrap class=cool align=center valign=middle><IMG SRC="PicofNan.jpg"></IMG></TD>-->
-<TD nowrap class=cool align=center valign=middle><IMG SRC="nan_ori_seg.jpg"></IMG></TD>
-<TD nowrap class=cool valign=middle>
+  <!-- ===== Research: the story ===== -->
+  <table class="section"><tbody>
+    <tr><td>
+      <heading>Research</heading>
+      <p>
+        I want to understand <strong>how the brain sees and interacts with the world</strong>,
+        ideally through a single unified theory. Mathematically, I view intelligence as
+        <strong>compression</strong>, with dimension reduction as its most concrete form: squeezing a
+        flood of high-dimensional sensory input into the few variables that matter for perceiving
+        and acting. My roadmap follows that path:
+      </p>
+      <ul class="loop">
+        <li><strong>IMAGE</strong> &mdash; the evidence the senses compress (Q1&ndash;Q2).</li>
+        <li><strong>IMAGINE</strong> &mdash; the priors and internal models the brain uses to predict
+          what it has not yet seen (Q2&ndash;Q4).</li>
+        <li><strong>INTELLIGENCE</strong> &mdash; acting on those predictions: choosing what to do (Q5) and doing it precisely (Q6).</li>
+      </ul>
+      <p>
+        My models are inspired by neurobiology. They solve practical problems such as segmentation,
+        but I also use them as experiments: when a model's behavior matches human perception, or
+        fails to, it tells us something new about the brain. My approach follows the way physics
+        makes progress:
+      </p>
+      <ol class="loop">
+        <li><strong>Theory</strong> &mdash; unify the major brain theories (infomax, sparse coding,
+          attention and biased competition, perceptual learning and memory, the Bayesian brain)
+          to explain what we observe.</li>
+        <li><strong>Anomaly</strong> &mdash; apply the theory to hard problems, mainly
+          energy-based semantic segmentation, and find what it cannot explain.</li>
+        <li><strong>Refinement</strong> &mdash; refine the theory, then iterate.</li>
+      </ol>
+      <p class="note">
+        The loop is a form of <strong>recursive self-improvement (RSI)</strong>: each round uses the
+        current model to expose its own blind spots, and the refined theory becomes the tool for the
+        next round. The same idea now drives AI systems that improve themselves; here, what improves
+        is our theory of the brain.
+      </p>
+    </td></tr>
+  </tbody></table>
 
-<B>赵 楠 (Nan Zhao)</B><BR>
-PhD of computer science<BR>
-Florida State University<BR>
-Department of Computer Science<BR>
-MCH, Room 114<BR>
-Tallahassee, FL 32306-4530 - USA<BR>
-Office: +1 850 645 2257<BR>
-Email: nzhao AT cs DOT fsu DOT edu<BR>
-LinkedIn:
-<A HREF="http://www.linkedin.com/in/nanzhao217/">www.linkedin.com/in/nanzhao217/</A>
- 
-</TD></TR>
+  <!-- ===== Q1: Retina & LGN ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q1</span> <heading>Retina &amp; LGN</heading> <span class="qtitle">&mdash; The factory of <a href="https://en.wikipedia.org/wiki/Inception">INCEPTION</a>?</span><br>
+      <span class="qsub"><span class="tag">Compression</span><span class="tag">Bottom-Up Attention</span><span class="tag">Saliency Map</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        Seeing begins with compression: about 120 million photoreceptors feed only a million optic-nerve fibers. In line with Barlow&rsquo;s <strong>efficient coding</strong> (infomax) hypothesis, center&ndash;surround receptive fields in the retina and LGN keep contrast and change, discard the predictable, and highlight what stands out before the cortex sees anything. <em>&ldquo;To comprehend is to compress!&rdquo;</em> (Chaitin, <a href="https://arxiv.org/abs/math/0404335"><em>Meta Math!</em></a>). Vision does it at the very first layer, where dimension reduction and bottom-up attention begin.
+      </p>
+    </td></tr>
 
-<TR><TD class=cool align=center valign=middle><B>Education</B></TD>
-<TD class=cool>
-<UL>
-<LI>PhD, advised by <A HREF="http://www.cs.fsu.edu/~liux/">Dr. Xiuwen Liu</A>, 
-<A HREF="http://www.cs.fsu.edu/">Department of Computer Science</A>, 
-<A HREF="http://www.fsu.edu/">Florida State University</A>, 
-Tallahassee, FL, US - <font color="red"><EM>2015</EM></font> </LI>
-<LI>M.S., advised by Dr. Jianzhou Zhang, Pattern Recognition and Computer Vision, 
-<A HREF="http://www.scu.edu.cn/en/">Sichuan University</A>, 
-Chengdu, Sichuan, China - <font color="brown"><EM>2008</EM></font> </LI>
-<LI>B.S., advised by Dr. Bingfa Li, 
-<A HREF="http://www.scu.edu.cn/computer2012/">College of Computer Science</A>, 
-<A HREF="http://www.scu.edu.cn/en/">Sichuan University</A>, 
-Chengdu, Sichuan, China - <font color="brown"><EM>2005</EM></font></LI>
-</UL></TD></TR>
+    <tr>
+      <td class="thumb"><img src="fsu/research/small_micro_seg.gif" alt="receptive field segmentation"></td>
+      <td style="width:75%">
+        <papertitle>Receptive Fields for Salient Object Segmentation at Nano Scale</papertitle>
+        <br><em>PhD Dissertation, Chapter 3</em>
+        <p>
+          Existing segmentation methods often fail on <strong>noisy, high-resolution data</strong>
+          such as nano-scale tomograms. Following the saliency-map idea of
+          <a href="https://ilab.usc.edu/publications/doc/Itti_etal98pami.pdf">Itti, Koch &amp; Niebur</a>, this is a
+          <strong>bottom-up visual attention</strong> model: center&ndash;surround receptive fields from
+          the retina and LGN, plus V1 orientation selectivity, pick out what stands out and localize
+          3D salient objects in a 600&times;1400&times;432 cryo-electron tomogram. The resulting membrane
+          segmentation is on par with methods built specifically for that task.
+        </p>
+      </td>
+    </tr>
 
-<TR><TD class=cool align=center valign=middle><B>Calendar</B></TD>
-<TD class=cool>
-See <A HREF="calendar.html">calendar.html</A>
-to check my schedule.
-</TD></TR>
+    <tr>
+      <td class="thumb stack"><img src="fsu/research/fly.gif" alt="drosophila"><img src="fsu/research/fly_eye.gif" alt="reconstructed fly eye"></td>
+      <td style="width:75%">
+        <papertitle>Depth of Field for 3D Reconstruction</papertitle>
+        <br><em>PhD Dissertation, Section 4.2</em>
+        <p>
+          Depth perception draws on several early cues, including focus and blur as well as
+          binocular disparity. Borrowing the focus cue, a prototype system estimates range images from focus in microscopic image stacks, segments
+          them into biologically meaningful parts, and fits thin-plate-spline models to recover the
+          3D shape of <em>Drosophila</em> eyes.
+        </p>
+      </td>
+    </tr>
 
-<TR><TD class=cool align=center valign=middle><B>Research</B></TD>
-<TD class=cool>
-See <A HREF="research.html">publications/</A>
-for <font color="red">updates in 2017</font>. </TD></TR>
+    <tr><td colspan="2" class="anomaly">
+      <strong>Anomaly &rarr;</strong> Bottom-up saliency finds what <em>stands out</em>, not what <em>matters</em>: in noisy data, noise stands out too. Telling them apart needs prior knowledge. &rarr; Q2
+    </td></tr>
+  </tbody></table>
 
-<TR><TD class=cool align=center valign=middle><B>Courses</B></TD>
-<TD class=cool>
-See <A HREF="courses.html">courses/</A>
-</TD></TR>
+  <!-- ===== Q2: Visual cortex ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q2</span> <heading>Visual Cortex</heading> <span class="qtitle">&mdash; The battle between <a href="https://en.wikipedia.org/wiki/Pride_and_Prejudice">BRIGHT and PREJUDICE</a>?</span><br>
+      <span class="qsub"><span class="tag">Latent Space</span><span class="tag">Bayesian Inference</span><span class="tag">Deep Learning</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        In the visual cortex, a deep hierarchy of receptive fields sits between two forces: <em>bright</em>, bottom-up evidence from the eyes, and <em>prejudice</em>, top-down priors over a learned <strong>latent space</strong> of what we already know. What we perceive is the posterior that combines them, and learning how to strike that balance is much of what deep networks learn to do.
+      </p>
+    </td></tr>
 
-<TR><TD class=cool align=center valign=middle><B>Notes</B></TD>
-<TD class=cool>
-See <A HREF="notes.html">notes/</A>
-</TD></TR>
+    <tr>
+      <td class="thumb"><img src="fsu/research/dim_red_plot.png" alt="hybrid PCA-LDA"></td>
+      <td style="width:75%">
+        <a href="http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=6033499"><papertitle>A Hybrid PCA-LDA Model for Dimension Reduction</papertitle></a>
+        <br>
+        <strong>Nan Zhao</strong>, Washington Mio, Xiuwen Liu
+        <br>
+        <em>International Joint Conference on Neural Networks (IJCNN)</em>, 2011
+        <br>
+        <a href="fsu/publication/nzhao2011ijcnn.pdf">pdf</a> /
+        <a href="http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=6033499">IEEE</a>
+        <p>
+          The bright-versus-prejudice trade-off, made <em>explicit</em>. PCA is unsupervised and
+          follows only the input, the <em>bright</em> side; LDA uses class labels, i.e. prior
+          knowledge, the <em>prejudice</em> side. The hybrid model searches for the optimal balance
+          between the two, a linear analogue of the posterior above, and that optimum beats PCA, LDA
+          and their two-stage combination on classification tasks.
+        </p>
+      </td>
+    </tr>
 
-</TABLE>
+    <tr>
+      <td class="thumb"><img src="fsu/research/small_hiv_seg.gif" alt="level set segmentation"></td>
+      <td style="width:75%">
+        <papertitle>Re-initialization-Free Level Set Segmentation via Prior Propagation</papertitle>
+        <br><em>PhD Dissertation, Sections 4.3&ndash;4.4</em>
+        <p>
+          The same trade-off, optimized <em>implicitly</em> through an energy
+          that combines gradient information, a level-set shape prior and spatial priors from
+          nearby slices. Tested on segmenting HIV membranes in 3D cryo-electron tomograms.
+        </p>
+      </td>
+    </tr>
 
-<BR>
-<B>Miscellaneous</B>
+    <tr>
+      <td class="thumb pair"><img src="fsu/research/tattoo_ori.gif" alt="tattoo input"><img src="fsu/research/tattoo_seg.gif" alt="tattoo segmentation"></td>
+      <td style="width:75%">
+        <a href="http://spie.org/Publications/Proceedings/Paper/10.1117/12.884368"><papertitle>Unsupervised Tattoo Segmentation Combining Bottom-Up and Top-Down Cues</papertitle></a>
+        <br>
+        Josef D. Allen, <strong>Nan Zhao</strong>, Jiangbo Yuan, Xiuwen Liu
+        <br>
+        <em>SPIE Defense, Security, and Sensing</em>, 2011
+        <br>
+        <a href="http://spie.org/Publications/Proceedings/Paper/10.1117/12.884368">paper</a>
+        <p>
+          Bright and prejudice working together. Tattoos have an unknown number of parts and
+          arbitrary shapes, so bottom-up appearance alone cannot describe them; top-down knowledge
+          of skin turns the task into tattoo&ndash;skin figure&ndash;ground segmentation. The results
+          give state-of-the-art tattoo classification.
+        </p>
+      </td>
+    </tr>
 
-<UL><LI>
-<A HREF="http://www.psych.neu.edu/faculty/y.petrov/most-important-vision-papers.html">
-Top 100 papers in Vision Science</A> - highly recommend.
-</LI></UL>
+    <tr><td colspan="2" class="anomaly">
+      <strong>Anomaly &rarr;</strong> Priors about a single object break down when the target is tiny and buried in noise. The brain needs a richer code for what things are, and clues from their surroundings. &rarr; Q3
+    </td></tr>
+  </tbody></table>
 
-<UL><LI>
-<A HREF="http://cognitivesciencesociety.org/index.html">The Cognitive Science Society</A> -
-<A HREF="http://www.cs.cmu.edu/afs/cs/project/cil/ftp/html/txtv-groups.html">Computer Vision Research Groups</A> -
-<A HREF="http://neurotree.org/neurotree/index.php">Neurotree</A> -
-<A HREF="http://www.cvpapers.com/index.html">Computer Vision Resource</A> -
-<A HREF="http://www.imagescience.org/">Image Science</A> -
-<A HREF="http://papers.nips.cc/">NIPS</A> -
-<A HREF="http://rodrigob.github.io/are_we_there_yet/build/#semantic_labeling-dataset-type">Standard CV Dataset Collection</A> -
-<A HREF="http://www.cvlibs.net/projects/autonomous_vision_survey/">Survey on Autonomous Vision</A>
-</LI></UL>
+  <!-- ===== Q3: Inferotemporal stream ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q3</span> <heading>Ventral Stream (PIT &rarr; CIT &rarr; AIT)</heading> <span class="qtitle">&mdash; The library of objects?</span><br>
+      <span class="qsub"><span class="tag">Invariant Representation</span><span class="tag">Object Recognition</span><span class="tag">ImageNet</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        Along the ventral stream, from PIT to AIT, neurons respond to ever more complex shapes, until single cells fire for a face or an object category regardless of position, size or viewpoint. IT works like a library of objects: a compact, invariant code for <em>what</em> things are, the same problem modern classifiers trained on ImageNet try to solve.
+      </p>
+    </td></tr>
 
-<UL><LI>
-<A HREf="http://www.math.utah.edu/lab/unix/unix-commands.html">UNIX Command Summary</A> -
-<A HREF="http://www.unix-manuals.com/refs/vi-ref/vi-ref.htm">VI tutorial</A> -
-<A HREF="http://opencv-srf.blogspot.com/">OpenCV Tutorial C++</A> -
-<A HREF="https://help.ubuntu.com/community/OpenCV">OpenCV + Ubuntu</A> -
-<A HREF="http://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html">Hadoop tutorial</A> -
-<A HREF="http://www.kaggle.com/">Kaggle (the home of data science)</A> -
-<A HREF="http://www.tutorialspoint.com/gnu_debugger/gdb_commands.htm">GDB tutorial</A> -
-<A HREF="http://cs.ecs.baylor.edu/~donahoo/tools/valgrind/">Valgrind tutorial</A> -
-<A HREF="http://google-styleguide.googlecode.com/svn/trunk/cppguide.html">Google C++ style</A> -
-<A HREF="http://www.yolinux.com/TUTORIALS/LinuxTutorialC++CodingStyle.html#CODEREVIEW">Linux C++ coding style</A> -
-<A HREF="http://bisqwit.iki.fi/story/howto/openmp/">Guide to OpenMP</A> -
-<A HREF="http://www.sourcetricks.com/p/design-patterns-using-c.html">Pattern Design in C++</A> -
-<A HREF="http://www.shawnlankton.com/2008/03/getting-started-with-mex-a-short-tutorial/">A Short MEX Tutorial and Demo</A> - 
-<A HREF="http://www.ling.upenn.edu/advice/latex/starting.html">LaTeX tutorial</A> -
-<A HREF="ftp://ftp.ams.org/pub/tex/doc/amsmath/short-math-guide.pdf">Mathmatics in LaTeX tutorial</A>
-</LI></UL>
+    <tr>
+      <td class="thumb"><div class="badge">ASML<br><span>SEM Inspection</span></div></td>
+      <td style="width:75%">
+        <papertitle>Defect Detection for E-Beam Wafer Inspection</papertitle>
+        <br><em>Architect, all inspection products &middot; ASML</em>
+        <p>
+          A library of objects at industrial scale. A wafer carries billions of nanometer-scale
+          patterns, and a defect is any pattern that departs from what should be there. To find the
+          few that are wrong, the system first needs a compact, <strong>invariant</strong> code for what
+          every normal pattern looks like, robust to noise, contrast and imaging variation. As
+          architect, I owned defect detection across the full inspection product line.
+        </p>
+      </td>
+    </tr>
 
-<UL><LI>
-<A HREF="http://www.cs.fsu.edu/~myers/cop3330/notes/">Notes and Resources for OOP</A> - 
-<A HREF="http://www.learncpp.com/">LearnCPP</A> - 
-<A HREF="http://www.dspguide.com/pdfbook.htm">The Scientist and Engineer's Guide to Digital Signal Processing</A> -
-<A HREF="http://hubel.med.harvard.edu/book/bcontex.htm">Eye, Brain and Vision, David Hubel</A> -
-</LI></UL>
+    <tr><td colspan="2" class="anomaly">
+      <strong>Anomaly &rarr;</strong> Even a perfect library of objects is passive: knowing <em>what</em> something is says nothing about <em>where</em> it is or how it relates to everything else. &rarr; Q4
+    </td></tr>
+  </tbody></table>
 
-<UL><LI>
-<A HREF="http://vendors.visionbib.com/codelist.html">CV Code Reference</A> -
-<A HREF="http://www.cs.stonybrook.edu/~kyamagu/mexopencv/matlab/">Mex from OpenCV</A> - 
-<A HREF="https://sites.google.com/site/3demimageprocessing/Home">Electron Tomography Processing</A> -
-<A HREF="http://www.robots.ox.ac.uk/~vgg/research/texclass/filters.html">Filter bank codes</A>
-</LI></UL>
+  <!-- ===== Q4: Parietal stream ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q4</span> <heading>Dorsal Stream (MT &rarr; MST &rarr; PP)</heading> <span class="qtitle">&mdash; <a href="https://en.wikipedia.org/wiki/The_Matrix">THE MATRIX</a> that correlates objects?</span><br>
+      <span class="qsub"><span class="tag">Context</span><span class="tag">Spatial Relations</span><span class="tag">Inference</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        The dorsal stream (MT, MST and posterior parietal cortex) tracks <em>where</em> things are and how they move, and encodes the spatial layout of objects relative to one another and to the body. That layout is context: knowing where a target usually sits relative to larger, easier structures lets the brain find objects too small or too noisy to recognize on their own.
+      </p>
+    </td></tr>
 
-<UL><LI>
-<A HREF="http://www.gmail.com">Gmail</A> -
-<A HREF="http://campus.fsu.edu">Blackboard</A> -
-<A HREF="http://www.sharelatex.com">ShareLaTex</A> -
-<A HREF="http://www.tutorialspoint.com">TutorialsPoint</A> -
-<A HREF="http://www.codeanywhere.com">CodeAnyWhere</A> -
-<A HREF="http://www.wikicfp.com/cfp/">WikiCFP</A> 
-</LI></UL>
-
-<UL><LI>
-<A HREF="http://www.nature.com/neuro/index.html">Nature Neuroscience</A> - 
-<A HREF="http://www.sciencemag.org/current.dtl">Science</A> -
-<A HREF="http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34">TPAMI</A> -
-<A HREF="http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=83">TIP</A> -
-<A HREF="http://springerlink.metapress.com/content/1573-1405/">IJCV</A> -
-<A HREF="http://www.sciencedirect.com/science/journal/10773142">CVIU</A> -
-<A HREF="http://www.sciencedirect.com/science/journal/00426989">VR</A> 
-</LI></UL>
-
-<UL><LI>
-<A HREF="http://cbcl.mit.edu/index.html">MIT-CBCL</A> -
-<A HREF="http://www.cs.nyu.edu/~yann/">NYU-VLG</A> -
-</LI></UL>
-
-<UL><LI>
-<A HREF="http://stat.fsu.edu/colloquium/">colloquium of stat</A> -
-<A HREF="http://www.math.fsu.edu/~mio/colloquium/schedule.math">colloquium of math</A>
-</LI></UL>
-
-<UL><LI>
-<A HREF="http://www.oxfordadvancedlearnersdictionary.com/">OALD</A> -
-<A HREF="http://dict.cn/">Dict.cn</A> -
-<A HREF="http://www.wordsmyth.net/">WordSmyth</A>
-</LI></UL>
+    <tr>
+      <td class="thumb"><img src="fsu/research/illustration.png" alt="context-sensitive segmentation"></td>
+      <td style="width:75%">
+        <a href="fsu/publication/nzhao2015icip.pdf"><papertitle>Nano-Scale Context-Sensitive Semantic Segmentation</papertitle></a>
+        <br>
+        <strong>Nan Zhao</strong>, C. Banerjee, Xiuwen Liu
+        <br>
+        <em>IEEE International Conference on Image Processing (ICIP)</em>, 2015 &nbsp;&middot;&nbsp; PhD Dissertation, Chapter 5
+        <br>
+        <a href="fsu/publication/nzhao2015icip.pdf">pdf</a>
+        <p>
+          Segmenting <strong>small</strong> objects under low SNR, low contrast and large data size
+          is a typical big-data problem. Building on Q1, robust spatial <strong>context cues between
+          objects</strong> narrow the search space, so microvilli spikes (~12&times;12&times;20 voxels)
+          in a 600&times;1400&times;432 tomogram are segmented accurately in 1&ndash;2 hours. State-of-the-art
+          semantic segmentation methods fail on the same data.
+        </p>
+      </td>
+    </tr>
 
 
-<HR>
+    <tr><td colspan="2" class="anomaly">
+      <strong>Anomaly &rarr;</strong> Context tells the brain what is where, but perception is not the end goal. The point of seeing is to act. &rarr; Q5
+    </td></tr>
+  </tbody></table>
 
-<DIV CLASS="footer">
-<CENTER>
+  <!-- ===== Q5: Basal ganglia ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q5</span> <heading>Basal Ganglia</heading> <span class="qtitle">&mdash; Learning what to do?</span><br>
+      <span class="qsub"><span class="tag">Reinforcement Learning</span><span class="tag">Reward Prediction Error</span><span class="tag">Sim-to-Real</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        Perception is only half of intelligence; the other half is acting on what we perceive, and acting starts with choosing. The basal ganglia learn which action to take by trial and error: dopamine neurons fire in proportion to the <strong>reward prediction error</strong> (<a href="https://doi.org/10.1126/science.275.5306.1593">Schultz, Dayan &amp; Montague, 1997</a>), the same temporal-difference signal that drives reinforcement learning. In <a href="https://doi.org/10.1016/S0893-6080(99)00046-5">Doya&rsquo;s</a> division of labor, the cortex learns without supervision (Q1&ndash;Q4), the basal ganglia learn from reward, and the cerebellum learns from a teacher (Q6). In physical AI, this is where control policies are trained by reward, often in simulation before they transfer to real machines.
+      </p>
+    </td></tr>
 
-<TABLE CELLPADDING="0" CELLSPACING="0" WIDTH="100%><TR VALIGN="top">
+    <tr>
+      <td class="thumb"><div class="badge">ASML<br><span>Physical AI</span></div></td>
+      <td style="width:75%">
+        <papertitle>Simulation-Driven Reinforcement Learning for Physical AI</papertitle>
+        <br><em>Tech lead &middot; ASML &middot; ongoing</em>
+        <p>
+          Trial and error is cheap in simulation and expensive on a real machine. I am driving a
+          project that brings <strong>simulation</strong> into the reinforcement-learning loop, so
+          policies do most of their learning in a simulated environment and then transfer to real
+          inspection and metrology tools (<strong>sim-to-real</strong>).
+        </p>
+      </td>
+    </tr>
 
-<td align="left">
+    <tr><td colspan="2" class="anomaly">
+      <strong>Anomaly &rarr;</strong> Reward says <em>which</em> action is good, but it is too sparse and too slow to make a movement precise. Fine control needs an error signal at every moment. &rarr; Q6
+    </td></tr>
+  </tbody></table>
 
-<P class="desc">
-<A HREF="index.html">[Home]</A> - 
-<A HREF="calendar.html">[Calendar]</A> - 
-<A HREF="research.html">[Research]</A> - 
-<A HREF="courses.html">[Courses]</A> -
-<A HREF="notes.html">[Notes]</A>
-</P>
-<P class="sm">Copyright &copy; 2015 by the Florida State University, <a href="http://cavis.fsu.edu/">CAVIS</a> and 
-<A HREF="mailto:nzhao@cs.fsu.edu">Nan Zhao</A></P.sm>
+  <!-- ===== Q6: Cerebellum ===== -->
+  <table class="section"><tbody>
+    <tr class="question"><td colspan="2">
+      <span class="qnum">Q6</span> <heading>Cerebellum</heading> <span class="qtitle">&mdash; Learning how to do it precisely?</span><br>
+      <span class="qsub"><span class="tag">Physical AI</span><span class="tag">World Models</span><span class="tag">Forward Models</span></span>
+    </td></tr>
+    <tr><td colspan="2" class="keywords">
+      <p style="margin-top:0">
+        Once an action is chosen, the cerebellum makes it precise. It predicts the sensory consequences of each movement and corrects itself from the error, a learned <strong>forward model</strong>. In my RL project (Q5), the simulator plays exactly this role: it models <strong>electron-beam imaging</strong>, predicting the SEM image the tool would produce for a given pattern and setting. The next step is to learn that simulator from data, turning it into a <strong>world model</strong>. Here prediction (IMAGINE) meets action (INTELLIGENCE) and closes the loop that began with IMAGE.
+      </p>
+    </td></tr>
 
-</td> 
+    <tr>
+      <td class="thumb"><div class="badge">SPIE<br><span>CD Metrology</span></div></td>
+      <td style="width:75%">
+        <a href="https://doi.org/10.1117/12.2515021"><papertitle>An Optimized Parameter Guidance System for Line/Space CD Metrology</papertitle></a>
+        <br>
+        <strong>Nan Zhao</strong>, Lingling Pu, Teng Wang, Wentian Zhou, Ming Xu, Wei Fang, Brian Lee
+        <br>
+        <em>SPIE Metrology, Inspection, and Process Control for Microlithography XXXIII</em>, 2019
+        <br>
+        <a href="https://doi.org/10.1117/12.2515021">paper</a> /
+        <a href="https://patents.google.com/patent/US11216938B2/en">patent: US 11,216,938</a>
+        <p>
+          The forward model at work. A parametric model of electron-beam imaging generates SEM images
+          of line/space patterns with known ground truth, so CD metrology algorithms can be qualified
+          and their parameters tuned against the truth rather than against noisy measurements.
+        </p>
+      </td>
+    </tr>
+  </tbody></table>
 
-<td align="right">
-<div id="clustrmaps-widget"></div><script type="text/javascript">var _clustrmaps = {'url' : '', 'user' : 1164030, 'server' : '3', 'id' : 'clustrmaps-widget', 'version' : 1, 'date' : '2015-03-27', 'lang' : 'en', 'corners' : 'square' };(function (){ var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'http://www3.clustrmaps.com/counter/map.js'; var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);})();</script><noscript><a href="http://www3.clustrmaps.com/user/75a11c2fe"><img src="http://www3.clustrmaps.com/stats/maps-no_clusters/ww2.cs.fsu.edu-~nzhao--thumb.jpg" alt="Locations of visitors to this page" /></a></noscript>
-</td>
+  <!-- ===== Bookmarks ===== -->
+  <table class="section"><tbody>
+    <tr><td>
+      <details>
+        <summary><heading>Bookmarks</heading></summary>
+        <ul>
+          <li><a href="http://www.psych.neu.edu/faculty/y.petrov/most-important-vision-papers.html">Top 100 papers in Vision Science</a> &mdash; highly recommended.</li>
+          <li>
+            <a href="http://cognitivesciencesociety.org/index.html">Cognitive Science Society</a> &middot;
+            <a href="http://neurotree.org/neurotree/index.php">Neurotree</a> &middot;
+            <a href="http://www.cvpapers.com/index.html">CV Papers</a> &middot;
+            <a href="http://papers.nips.cc/">NeurIPS Proceedings</a> &middot;
+            <a href="http://rodrigob.github.io/are_we_there_yet/build/#semantic_labeling-dataset-type">Are We There Yet (CV datasets)</a> &middot;
+            <a href="http://www.cvlibs.net/projects/autonomous_vision_survey/">Survey on Autonomous Vision</a>
+          </li>
+          <li>
+            <a href="http://hubel.med.harvard.edu/book/bcontex.htm">Eye, Brain and Vision (David Hubel)</a> &middot;
+            <a href="http://www.dspguide.com/pdfbook.htm">The Scientist and Engineer's Guide to DSP</a> &middot;
+            <a href="http://www.robots.ox.ac.uk/~vgg/research/texclass/filters.html">Filter bank codes</a> &middot;
+            <a href="http://www.kaggle.com/">Kaggle</a> &middot;
+            <a href="http://www.wikicfp.com/cfp/">WikiCFP</a>
+          </li>
+          <li>
+            Journals:
+            <a href="http://www.nature.com/neuro/index.html">Nature Neuroscience</a> &middot;
+            <a href="http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34">TPAMI</a> &middot;
+            <a href="http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">TIP</a> &middot;
+            <a href="http://www.sciencedirect.com/science/journal/10773142">CVIU</a> &middot;
+            <a href="http://www.sciencedirect.com/science/journal/00426989">Vision Research</a>
+          </li>
+          <li>
+            Older pages:
+            <a href="calendar.html">Calendar</a> &middot;
+            <a href="research.html">Research</a> &middot;
+            <a href="courses.html">Courses</a> &middot;
+            <a href="notes.html">Notes</a>
+          </li>
+        </ul>
+      </details>
+    </td></tr>
+  </tbody></table>
 
-</TR></TABLE>
+  <!-- ===== Footer ===== -->
+  <table class="section"><tbody>
+    <tr><td class="footer">
+      Design adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website</a>.
+    </td></tr>
+  </tbody></table>
 
-</CENTER>
-</DIV>
-
-</BODY></HTML>
-
+</td></tr></tbody></table>
+</body>
+</html>
