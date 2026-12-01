@@ -1,0 +1,273 @@
+<HTML><HEAD><LINK rel="stylesheet" href="style.css">
+<meta name="keywords" content="Nan, Zhao, attention, cognitive, vision, modeling, brain, computational, neuroscience, CAVIS, FSU">
+<TITLE>Nan Zhao's Courses Home Page</TITLE>
+</HEAD>
+<BODY>
+<CENTER><P><IMG SRC="FSU_log.jpg"></IMG></P>
+</CENTER>
+<P></P>
+
+<HR>
+<h2>General Idea: <font color="lime">Image <=> Imagine <=> Intelligence</font></h2>
+<HR>
+My primary research interest is on finding a unified theory to explain how brain, especially visual perception system, works. The philosophy behind my research is not only to build computational models relying on the understanding of brain for application purposes like dimension reduction and image segmentation but, even more important, to reveal unknown functions of brain and to refine brain theories via comparing the results of neurobiologically-motivated computational model with those of the experimental psychology. This philosophy can cooperate with a manner how research in physics moves forward: 1) building a theory to explain the observations; 2) discovering some phenomena that cannot be explained by current theory; 3) refining the theory to explain these phenomena.
+<P></P>
+<UL><LI>
+The first step is to build a unified theory that can explain the observations in neuroscience. Thus I'm interested in the major theories of brain, such as infomax, sparse coding, attention and bias competition, perceptual learning and memory as well as the Bayesian brain hypothesis. 
+</UL></LI>
+<UL><LI>
+The next two steps will iterate so as to steadily improve the unified theory. 
+I'm also interested in principle problems of those theories mentioned above when they are applied in applications. 
+These problems may indicate what the theory cannot explain and is thus worth refining. 
+I'm working on semantic segmentation in which a major branch is energy-based semantic segmentation, 
+grouping together pixels belonging to a semantic-meaningful object in an image via minimizing a defined energy function. 
+The way of energy minimization is similar to how the brain-related theories mentioned above work. 
+Thus it is worth exploring the potential of energy-based semantic segmentation as an application on brain theories, 
+a unified theory combining these theories and its improvement via testing it, 
+in the form of computational models, on the application of semantic segmentation. 
+The comparison of the segmentation results between the computational model and the experimental psychology will show where the theory doesn't cover. 
+</UL></LI>
+
+<HR>
+
+<font color='blue'>Even though this webpage is based on my dissertation work, it is organized and presented in a view of brain science. In contrast, my dissertation work is organized and presented in a view of computer science. Any comments or feedback will be more than welcome. </font>
+
+<HR>
+<h3>Question 1: Retina and LGN -- the Factory of 
+<a href="http://en.wikipedia.org/wiki/Inception">INCEPTION</a>? </h3>
+<HR>
+
+<!--
+<table class="lamp">
+    <tr>
+	<th>
+	<img src="research/small_micro_ori.gif" width=278 height=120 text="hello"/>
+	</th>
+	<th rowspan = "2">
+	<h3>Context-Sensitive Semantic Segmentation (Microvilli)</h3>
+	</th>
+    </tr>
+    <tr>
+	<th>
+	<img src="research/small_micro_seg.gif" width=278 height=120 text="hello"/>
+	</th>
+    </tr>
+</table>
+-->
+
+<table class="lamp">
+    <tr>
+	<td rowspan="3">
+	<img src="research/small_micro_seg.gif" width=278 height=120 text="hello"/>
+	</td>
+	<td>
+	<h4>Project 1. <font color="lime">Receptive Field</font> 
+	for Salient Object Segmentation in Nano Scale</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: Existing segmentation methods often fail in 
+	<font color="red"><b>noisy data with high resolution</b></font>, 
+	such as nano-scale data with intrinsic imaging limitations. 
+	This work explores the functions of simple receptive field model in retina and LGN 
+	for three-dimensional (3D) salient object localization in nano scale. 
+	The efficiency of this model is demonstrated on a <b>600x1400x432</b> cry-electron 
+	tomogram, for which our method yields satisfied membrane segmentation that is similar 
+	to the segmentation of the state of the art specifically designed for nano-scale membrane 
+	segmentation. (Note: orientation-sensitive receptive field from V1 is involved 
+	to produce accurate segmentation)</li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Chapter 3 of my dissertation </li></td>
+    </tr>
+</table>
+
+<HR>
+
+<table class="lamp">
+    <tr>
+	<td rowspan="3">
+	<img src="research/fly.gif" width=140 height=80 text="hello"/>
+	</td>
+	<td rowspan="4">
+	<img src="research/fly_eye.gif" width=140 height=70 text="hello"/>
+	</td>
+	<td>
+	<h4>Project 2. <font color="lime">Depth of Field</font> 
+	for Three-Dimentional Reconstruction</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: In LGN, temporal correlations/decorrelations (i.e.: focus-of-attension shift) 
+	and spatial correlations (i.e.: receptive field with different scale/depth) from both eyes are explored 
+	to benefit a 3D representation of object space. 
+	In this work, we explore the depth of field by developing a prototype system that 
+	allows efficient acquisition of 3D drosophila reconstraction.  
+	The system first acquires (multiple) microscopic image stacks and then estimates the underlying surface
+	by estimating a range image for each stack based on the estimation of focusing. 
+	The range image is then segmented into different pieces of biological significance and 
+	parametric shape models (thin plate spline models) are derived to
+	characterize the underlying surface of each component. 
+	We demonstrate the effectiveness of the proposed method by extracting the 3D shape of eyes and 
+	other parts from images stacks. </li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Section 4.2 of my dissertation </li></td>
+    </tr>
+</table>
+
+<HR>
+
+<b>Hot Keywords in Literature</b>: <font color='blue'><b>Salient Map, Clustering</b></font> 
+
+<HR>
+<h3>Question 2: Visual Cortex -- the Battle between 
+<a href="http://en.wikipedia.org/wiki/Pride_and_Prejudice">BRIGHT and PREJUDICE</a>? </h3>
+<HR>
+
+<table class="lamp">
+    <tr>
+	<td rowspan="3">
+	<img src="research/dim_red_plot.png" width=278 height=190 text="hello"/>
+	</td>
+	<td>
+	<h4>Project 3. <font color="lime">Reducing the Dimensionality</font> of Data with a Hybrid Model</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: The feaure space in the visual cortex consists of 
+	feature responses from receptive fields organized in <b>a hierachical or deep architecture</b>. 
+	On one hand, simple receptive fields in low level capture information from <b>visual input</b>; 
+	on the other hand, more complicated receptive fields in higher level are more adaptive to <b>prior 
+	information</b> from Inferotemporal Stream and Parietal Stream. Thus the feature space is maintained 
+	in <b>an optimized manner</b>. In order to <b>explicitly</b> optimize discrimination performance in a more generative way, 
+	a hybrid dimension reduction model combining principle component analysis (PCA) and 
+	linear discriminant analysis (LDA) is proposed in this work. We also present a dimension reduction 
+	algorithm correspondingly and illustrate the method with several <b>classification</b> experiments. 
+	Our results have shown that there exists an optimized solution from the hybrid model that 
+	outperforms PCA, LDA and the combination of them in two separate stages.</li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Zhao, Nan, Washington Mio, and Xiuwen Liu. "A hybrid PCA-LDA model for dimension reduction." Neural Networks (IJCNN), The 2011 International Joint Conference on. IEEE, 2011. <a href="http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6033499">[Paper]</a>, <a href="publication/zhao2011hybrid_poster.ppt">[Poster]</a></li></td>
+    </tr>
+</table>
+
+<HR>
+
+<table class="lamp">
+    <tr> 
+	<td rowspan="3">
+	    <img src="research/small_hiv_seg.gif" width=140 height=170/>
+	</td>
+	<td>
+            <h4>Project 4. Re-initilization Free Level Set Segmentation Based on 
+	    <font color="lime">Prior</font> Propagation</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: Similar to Project 3, this work explores feature space optimization based 
+	on a hybrid model consisting of both low level features from <b>visual input</b> and high level features 
+	from <b>prior information</b>. However, the feature optimization is <b>implicitly</b> carried out 
+	on feature-based energy and is tested on <b>segmentation</b> of HIV membrane in 3D cryo-electron tomogram. 
+	Such energy consists of contributions from gradient information, shape prior of ideal level set function 
+	and spatial prior from nearby slices. Our results have shown that the optimizatoin of the feature based 
+	energy function also allows us to extract ideal segmentation in 3D. </li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Sections 4.3, 4.4 of my dissertation </li></td>
+    </tr>
+</table>
+
+<HR>
+
+<b>Hot Keywords in Literature</b>: <font color='blue'><b>Deep Learning</b></font> 
+
+
+<HR>
+<h3>Question 3: Inferotemporal Stream (AIT/CIT/PIT) -- the library of objects? </h3>
+<HR>
+
+<HR>
+
+<b>Hot Keywords in Literature</b>: <font color='blue'><b>ImageNet, Classification</b></font> 
+
+<HR>
+<h3>Question 4: Parietal Stream (PP/MST/MT) -- 
+<a href="http://en.wikipedia.org/wiki/The_Matrix">THE MATRIX</a> that correlates objects? </h3>
+<HR>
+
+<table class="lamp">
+    <tr>
+	<td rowspan="3">
+	<img src="research/illustration.png" width=278 height=230/>
+	</td>
+	<td>
+	<h4>Project 5. Nano-Scale <font color="lime">Context-Sensitive</font> Semantic Segmentation</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: <font color="red"><b>Small</b></font> object segmentation 
+	is still a challenging problem, especially when encountering <font color=red><b> low SNR, 
+	low contrast and large data size</b></font>. It is hence a typical problem of 
+	<font color="red"><b>big data</b></font>. Following Project 1, 
+	this work proposes a new context-sensitive method for segmenting 
+	3D volumes. By using robust <b>context cues</b> (relationships/interactions) 
+	<b>between objects</b> to efficiently narrow the search space of the target object, 
+	we achieve tractable and reliable nano-scale semantic segmentation. 
+	We demonstrate our method on a <b>600x1400x432</b> tomogram for segmenting microvilli spikes 
+	(<b>12x12x20</b> in general), for which our method yields accurate spike segmentation 
+	in <b>1~2 hours</b>, whereas the state-of-the-art semantic segmentation methods fail 
+	due to their inability to handle problems mentioned above. </li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Chapter 5 of my dissertation </li></td>
+    </tr>
+</table>
+
+<HR>
+
+<table class="lamp">
+    <tr> 
+	<td rowspan="3">
+	    <img src="research/tattoo_ori.gif" width=130 height=160/>
+	</td>
+	<td rowspan="3">
+	    <img src="research/tattoo_seg.gif" width=130 height=160/>
+	</td>
+	<td>
+            <h4>Project 6. <font color="lime">Context-Sensitive</font> Tattoo Segmentation and Classification</h4>
+	</td>
+    </tr>
+    <tr>
+	<td><li><b>Description</b>: In object-centered semantic segmentation, information from the background 
+	is considered as noise. However, for some objects, it is difficult to described them in terms of their 
+	own appearance characters. In this work, we developed a context-sensitive semantic segmentation algorithm 
+	for extracting tattoos in an image. Segmentation of tattoo with unknown number of connected components 
+	and arbitrary shapes is transferred to a figure-ground (tattoo-skin) segmentation. 
+	We also applied our segmentation results on multiple tasks of tattoo classification and demonstrated 
+	the state-of-the-art performance using our algorithm. 
+	</li></td>
+    </tr>
+    <tr>
+	<td><li><b>Publication</b>: Allen, Josef D., Nan Zhao, Jiangbo Yuan, Xiuwen Liu. "Unsupervised tattoo segmentation combining bottom-up and top-down cues." SPIE Defense, Security, and Sensing. International Society for Optics and Photonics, 2011. <a href="http://spie.org/Publications/Proceedings/Paper/10.1117/12.884368">[Paper]</a></li></td>
+    </tr>
+</table>
+
+<HR>
+
+<b>Hot Keywords in Literature</b>: <font color='blue'><b>Context, Inference, Big Data</b></font> 
+
+<HR>
+
+<CENTER><P class="desc">
+<A HREF="index.html">[Home]</A> - 
+<A HREF="calendar.html">[Calendar]</A> - 
+<A HREF="research.html">[Research]</A> -
+<A HREF="courses.html">[Courses]</A> -
+<A HREF="notes.html">[Notes]</A>
+</P></CENTER>
+
+<HR>
+
+<CENTER><P class="sm">Copyright &copy; 2015 by the Florida State University, CAVIS and 
+<A HREF="mailto:nzhao@cs.fsu.edu">Nan Zhao</A></P.sm></CENTER> </BODY></HTML>
