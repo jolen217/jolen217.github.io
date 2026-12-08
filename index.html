@@ -58,7 +58,7 @@
         <p style="text-align:center"><name>Nan Zhao III (赵楠)</name></p>
         <p style="text-align:center" class="motto">Life-Long Roadmap:<br>IMAGE &hArr; IMAGINE &hArr; INTELLIGENCE</p>
         <p>
-          I'm a staff software engineer at <a href="https://www.asml.com/">ASML</a> in San Jose, where I lead a small team landing physical AI solutions on perception systems across all SEM inspection and metrology products. Before joining ASML in 2015, I did my PhD at <a href="https://www.fsu.edu/">FSU</a> with <a href="http://www.cs.fsu.edu/~liux/">Dr. Xiuwen Liu</a>, my M.S. with Dr. Jianzhou Zhang and B.S. at <a href="http://www.scu.edu.cn/en/">SCU</a>, all in Computer Science.
+          I'm a staff software engineer at <a href="https://www.asml.com/">ASML</a> in San Jose, where I lead a small team landing physical AI solutions on perception systems across all E-Beam inspection and metrology products. Before joining ASML in 2015, I did my PhD at <a href="https://www.fsu.edu/">FSU</a> with <a href="http://www.cs.fsu.edu/~liux/">Dr. Xiuwen Liu</a>, my M.S. with Dr. Jianzhou Zhang and B.S. at <a href="http://www.scu.edu.cn/en/">SCU</a>, all in Computer Science.
         </p>
         <p style="text-align:center">
           <a href="mailto:nan.zhao.career@gmail.com">Email</a> &nbsp;/&nbsp;
@@ -130,6 +130,9 @@
       <td style="width:75%">
         <papertitle>Receptive Fields for Salient Object Segmentation at Nano Scale</papertitle>
         <br><em>PhD Dissertation, Chapter 3</em>
+        <br>
+        <a href="publication/nzhao2015dissertation.pdf">pdf</a> /
+        <a href="https://repository.lib.fsu.edu/islandora/object/fsu%3A253156">FSU Repository</a>
         <p>
           Existing segmentation methods often fail on <strong>noisy, high-resolution data</strong>
           such as nano-scale tomograms. Following the saliency-map idea of
@@ -143,10 +146,38 @@
     </tr>
 
     <tr>
+      <td class="thumb"><div class="badge">ICPR 2014<br><span>Segmentation Contest</span></div></td>
+      <td style="width:75%">
+        <papertitle>Deep Brain Model for Unsupervised Color Texture Segmentation</papertitle>
+        <br>
+        <strong>Nan Zhao</strong>
+        <br>
+        <em>International Conference on Pattern Recognition (ICPR), Contest on Unsupervised Image Segmentation,</em> 2014
+        <br>
+        <a href="https://mosaic.utia.cas.cz/icpr2014/?5">ranking</a> /        <a href="https://ieeexplore.ieee.org/document/6976974">contest report (IEEE)</a>
+        <p>
+          The same receptive fields, taken to natural color images. The model mimics the
+          <strong>deep structure of the primate visual cortex</strong>: a pool of retina/LGN and
+          early-vision receptive fields runs at every level of a deep scale space to produce feature
+          maps, and graph-based segmentation then picks object boundaries among super-pixel edges.
+          No training and no knowledge of the number of regions. I entered the
+          model as it was, without the pre- and post-processing that usually raises benchmark
+          scores, because the point was to measure what the receptive fields alone can do. It achieved the best
+          variation of information and missed error of all entries on the validation set; its main
+          weakness was <strong>under-segmentation</strong>,
+          merging neighboring textures that early receptive fields cannot tell apart.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
       <td class="thumb stack"><img src="images/fly.gif" alt="drosophila"><img src="images/fly_eye.gif" alt="reconstructed fly eye"></td>
       <td style="width:75%">
         <papertitle>Depth of Field for 3D Reconstruction</papertitle>
         <br><em>PhD Dissertation, Section 4.2</em>
+        <br>
+        <a href="publication/nzhao2015dissertation.pdf">pdf</a> /
+        <a href="https://repository.lib.fsu.edu/islandora/object/fsu%3A253156">FSU Repository</a>
         <p>
           Depth perception draws on several early cues, including focus and blur as well as
           binocular disparity. Borrowing the focus cue, a prototype system estimates range images from focus in microscopic image stacks, segments
@@ -157,7 +188,7 @@
     </tr>
 
     <tr><td colspan="2" class="anomaly">
-      <strong>Anomaly &rarr;</strong> Bottom-up saliency finds what <em>stands out</em>, not what <em>matters</em>: in noisy data, noise stands out too. Telling them apart needs prior knowledge. &rarr; Q2
+      <strong>Anomaly &rarr;</strong> Bottom-up saliency finds what <em>stands out</em>, not what <em>matters</em>: in noisy data, noise stands out too, and in natural scenes two different textures can look the same to early receptive fields. Telling them apart needs prior knowledge. &rarr; Q2
     </td></tr>
   </tbody></table>
 
@@ -183,7 +214,7 @@
         <em>International Joint Conference on Neural Networks (IJCNN)</em>, 2011
         <br>
         <a href="publication/nzhao2011ijcnn.pdf">pdf</a> /
-        <a href="http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=6033499">IEEE</a>
+        <a href="https://ieeexplore.ieee.org/document/6033499">IEEE</a>
         <p>
           The bright-versus-prejudice trade-off, made <em>explicit</em>. PCA is unsupervised and
           follows only the input, the <em>bright</em> side; LDA uses class labels, i.e. prior
@@ -199,6 +230,9 @@
       <td style="width:75%">
         <papertitle>Re-initialization-Free Level Set Segmentation via Prior Propagation</papertitle>
         <br><em>PhD Dissertation, Sections 4.3&ndash;4.4</em>
+        <br>
+        <a href="publication/nzhao2015dissertation.pdf">pdf</a> /
+        <a href="https://repository.lib.fsu.edu/islandora/object/fsu%3A253156">FSU Repository</a>
         <p>
           The same trade-off, optimized <em>implicitly</em> through an energy
           that combines gradient information, a level-set shape prior and spatial priors from
@@ -283,9 +317,10 @@
         <br>
         <strong>Nan Zhao</strong>, C. Banerjee, Xiuwen Liu
         <br>
-        <em>IEEE International Conference on Image Processing (ICIP)</em>, 2015 &nbsp;&middot;&nbsp; PhD Dissertation, Chapter 5
+        <em>IEEE International Conference on Image Processing (ICIP)</em>, 2015 
         <br>
-        <a href="publication/nzhao2015icip.pdf">pdf</a>
+        <a href="publication/nzhao2015icip.pdf">pdf</a> /
+        <a href="https://dl.acm.org/doi/abs/10.1109/ICIP.2015.7351366">IEEE</a>
         <p>
           Segmenting <strong>small</strong> objects under low SNR, low contrast and large data size
           is a typical big-data problem. Building on Q1, robust spatial <strong>context cues between
